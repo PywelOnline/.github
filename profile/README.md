@@ -19,38 +19,4 @@ Pywel is one of the best-looking worlds anyone has ever made, and right now you 
 
 Do something out there and someone else sees it. They remember it. Sometimes they make you pay for it. That's what we're after: what you do has consequences, players run the economy, there are real reasons to group up, and over time the community shapes the world.
 
-How far along we are
-Further than you might think. The game already signs in to our server, loads your character into the world, keeps track of you as you walk around and saves your progress. Log out, come back later, and you're standing right where you left.
 
-To get here we built:
-
-our own network code between the game and the server
-a server split into separate pieces: the gateway, login, characters and saves, and the world itself
-a tool that writes the game's network messages for us, from what we've worked out about the game
-our own launcher, plus a DLL that runs inside your copy of the game
-our own on-screen pieces made from the game's own UI, with every text ready to be translated
-the game's own data (items, gear, cooldowns, enemies) exported for the server, so we can rebalance it for multiplayer
-a knowledge base of how the game works, with proof behind every finding
-Everything is reviewed and tested before it goes in, and the server was built with a lot of players in mind from day one.
-
-Questions people ask
-Is this a co-op mod?
-No. It's a separate online experience with its own servers and its own rules. Nobody joins your single-player campaign.
-
-Will it mess with my single-player saves?
-No. Your single-player game and your saves stay exactly as they are.
-
-Do I need to own Crimson Desert?
-Yes. We don't hand out any game files. You play with your own copy.
-
-Is it free?
-Yes. It's a fan project and nobody makes money from it.
-
-When can I play?
-There's no date yet. When there's something to try, the Discord hears about it first.
-
-Is Pearl Abyss involved?
-No. We have nothing to do with Pearl Abyss.
-
-Come say hi
-Everything happens on the Discord. Come follow along, ask questions, or give us a hand if you want to help build it: join the Pywel Online Discord.
